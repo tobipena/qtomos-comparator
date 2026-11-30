@@ -1,0 +1,455 @@
+{
+  "metadata": {
+    "circuit_name": "ghz",
+    "qubits": 3,
+    "mode": "sim",
+    "shots": 1024,
+    "endian": "big",
+    "timestamps": {
+      "start": "2026-11-26T21:55:08.155978-03:00",
+      "end": "2026-11-26T21:55:08.207032-03:00"
+    }
+  },
+  "measurements": {
+    "XXX": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.166443-03:00",
+        "end": "2026-11-26T21:55:08.167180-03:00"
+      },
+      "counts": {
+        "000": 256,
+        "011": 256,
+        "101": 256,
+        "110": 256
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nh q0[0];\nh q0[1];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nh q0[0];\nh q0[1];\nh q0[2];\n"
+    },
+    "XXY": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.167180-03:00",
+        "end": "2026-11-26T21:55:08.168586-03:00"
+      },
+      "counts": {
+        "000": 128,
+        "001": 128,
+        "010": 128,
+        "011": 128,
+        "100": 128,
+        "101": 128,
+        "110": 128,
+        "111": 128
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nh q0[0];\nh q0[1];\nsdg q0[2];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nh q0[0];\nh q0[1];\nrz(-1.5707963267948966) q0[2];\nh q0[2];\n"
+    },
+    "XXZ": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.168586-03:00",
+        "end": "2026-11-26T21:55:08.168586-03:00"
+      },
+      "counts": {
+        "000": 128,
+        "001": 128,
+        "010": 128,
+        "011": 128,
+        "100": 128,
+        "101": 128,
+        "110": 128,
+        "111": 128
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nh q0[0];\nh q0[1];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nh q0[0];\nh q0[1];\n"
+    },
+    "XYX": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.168586-03:00",
+        "end": "2026-11-26T21:55:08.169616-03:00"
+      },
+      "counts": {
+        "000": 128,
+        "001": 128,
+        "010": 128,
+        "011": 128,
+        "100": 128,
+        "101": 128,
+        "110": 128,
+        "111": 128
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nh q0[0];\nsdg q0[1];\nh q0[1];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nh q0[0];\nrz(-1.5707963267948966) q0[1];\nh q0[1];\nh q0[2];\n"
+    },
+    "XYY": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.169616-03:00",
+        "end": "2026-11-26T21:55:08.170597-03:00"
+      },
+      "counts": {
+        "001": 256,
+        "010": 256,
+        "100": 256,
+        "111": 256
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nh q0[0];\nsdg q0[1];\nh q0[1];\nsdg q0[2];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nh q0[0];\nrz(-1.5707963267948966) q0[1];\nh q0[1];\nrz(-1.5707963267948966) q0[2];\nh q0[2];\n"
+    },
+    "XYZ": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.170597-03:00",
+        "end": "2026-11-26T21:55:08.170597-03:00"
+      },
+      "counts": {
+        "000": 128,
+        "001": 128,
+        "010": 128,
+        "011": 128,
+        "100": 128,
+        "101": 128,
+        "110": 128,
+        "111": 128
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nh q0[0];\nsdg q0[1];\nh q0[1];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nh q0[0];\nrz(-1.5707963267948966) q0[1];\nh q0[1];\n"
+    },
+    "XZX": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.171598-03:00",
+        "end": "2026-11-26T21:55:08.171598-03:00"
+      },
+      "counts": {
+        "000": 128,
+        "001": 128,
+        "010": 128,
+        "011": 128,
+        "100": 128,
+        "101": 128,
+        "110": 128,
+        "111": 128
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nh q0[0];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nh q0[0];\nh q0[2];\n"
+    },
+    "XZY": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.171598-03:00",
+        "end": "2026-11-26T21:55:08.172599-03:00"
+      },
+      "counts": {
+        "000": 128,
+        "001": 128,
+        "010": 128,
+        "011": 128,
+        "100": 128,
+        "101": 128,
+        "110": 128,
+        "111": 128
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nh q0[0];\nsdg q0[2];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nh q0[0];\nrz(-1.5707963267948966) q0[2];\nh q0[2];\n"
+    },
+    "XZZ": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.172599-03:00",
+        "end": "2026-11-26T21:55:08.173598-03:00"
+      },
+      "counts": {
+        "000": 256,
+        "011": 256,
+        "100": 256,
+        "111": 256
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nh q0[0];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nh q0[0];\n"
+    },
+    "YXX": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.173598-03:00",
+        "end": "2026-11-26T21:55:08.174598-03:00"
+      },
+      "counts": {
+        "000": 128,
+        "001": 128,
+        "010": 128,
+        "011": 128,
+        "100": 128,
+        "101": 128,
+        "110": 128,
+        "111": 128
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nsdg q0[0];\nh q0[0];\nh q0[1];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nrz(-1.5707963267948966) q0[0];\nh q0[0];\nh q0[1];\nh q0[2];\n"
+    },
+    "YXY": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.174598-03:00",
+        "end": "2026-11-26T21:55:08.175597-03:00"
+      },
+      "counts": {
+        "001": 256,
+        "010": 256,
+        "100": 256,
+        "111": 256
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nsdg q0[0];\nh q0[0];\nh q0[1];\nsdg q0[2];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nrz(-1.5707963267948966) q0[0];\nh q0[0];\nh q0[1];\nrz(-1.5707963267948966) q0[2];\nh q0[2];\n"
+    },
+    "YXZ": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.175597-03:00",
+        "end": "2026-11-26T21:55:08.175597-03:00"
+      },
+      "counts": {
+        "000": 128,
+        "001": 128,
+        "010": 128,
+        "011": 128,
+        "100": 128,
+        "101": 128,
+        "110": 128,
+        "111": 128
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nsdg q0[0];\nh q0[0];\nh q0[1];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nrz(-1.5707963267948966) q0[0];\nh q0[0];\nh q0[1];\n"
+    },
+    "YYX": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.176598-03:00",
+        "end": "2026-11-26T21:55:08.177598-03:00"
+      },
+      "counts": {
+        "001": 256,
+        "010": 256,
+        "100": 256,
+        "111": 256
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nsdg q0[0];\nh q0[0];\nsdg q0[1];\nh q0[1];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nrz(-1.5707963267948966) q0[0];\nh q0[0];\nrz(-1.5707963267948966) q0[1];\nh q0[1];\nh q0[2];\n"
+    },
+    "YYY": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.179606-03:00",
+        "end": "2026-11-26T21:55:08.180598-03:00"
+      },
+      "counts": {
+        "000": 128,
+        "001": 128,
+        "010": 128,
+        "011": 128,
+        "100": 128,
+        "101": 128,
+        "110": 128,
+        "111": 128
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nsdg q0[0];\nh q0[0];\nsdg q0[1];\nh q0[1];\nsdg q0[2];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nrz(-1.5707963267948966) q0[0];\nh q0[0];\nrz(-1.5707963267948966) q0[1];\nh q0[1];\nrz(-1.5707963267948966) q0[2];\nh q0[2];\n"
+    },
+    "YYZ": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.180598-03:00",
+        "end": "2026-11-26T21:55:08.181599-03:00"
+      },
+      "counts": {
+        "000": 128,
+        "001": 128,
+        "010": 128,
+        "011": 128,
+        "100": 128,
+        "101": 128,
+        "110": 128,
+        "111": 128
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nsdg q0[0];\nh q0[0];\nsdg q0[1];\nh q0[1];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nrz(-1.5707963267948966) q0[0];\nh q0[0];\nrz(-1.5707963267948966) q0[1];\nh q0[1];\n"
+    },
+    "YZX": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.182598-03:00",
+        "end": "2026-11-26T21:55:08.183603-03:00"
+      },
+      "counts": {
+        "000": 128,
+        "001": 128,
+        "010": 128,
+        "011": 128,
+        "100": 128,
+        "101": 128,
+        "110": 128,
+        "111": 128
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nsdg q0[0];\nh q0[0];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nrz(-1.5707963267948966) q0[0];\nh q0[0];\nh q0[2];\n"
+    },
+    "YZY": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.187606-03:00",
+        "end": "2026-11-26T21:55:08.188601-03:00"
+      },
+      "counts": {
+        "000": 128,
+        "001": 128,
+        "010": 128,
+        "011": 128,
+        "100": 128,
+        "101": 128,
+        "110": 128,
+        "111": 128
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nsdg q0[0];\nh q0[0];\nsdg q0[2];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nrz(-1.5707963267948966) q0[0];\nh q0[0];\nrz(-1.5707963267948966) q0[2];\nh q0[2];\n"
+    },
+    "YZZ": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.188601-03:00",
+        "end": "2026-11-26T21:55:08.191612-03:00"
+      },
+      "counts": {
+        "000": 256,
+        "011": 256,
+        "100": 256,
+        "111": 256
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nsdg q0[0];\nh q0[0];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nrz(-1.5707963267948966) q0[0];\nh q0[0];\n"
+    },
+    "ZXX": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.191612-03:00",
+        "end": "2026-11-26T21:55:08.192612-03:00"
+      },
+      "counts": {
+        "000": 128,
+        "001": 128,
+        "010": 128,
+        "011": 128,
+        "100": 128,
+        "101": 128,
+        "110": 128,
+        "111": 128
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nh q0[1];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nh q0[1];\nh q0[2];\n"
+    },
+    "ZXY": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.193612-03:00",
+        "end": "2026-11-26T21:55:08.194612-03:00"
+      },
+      "counts": {
+        "000": 128,
+        "001": 128,
+        "010": 128,
+        "011": 128,
+        "100": 128,
+        "101": 128,
+        "110": 128,
+        "111": 128
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nh q0[1];\nsdg q0[2];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nh q0[1];\nrz(-1.5707963267948966) q0[2];\nh q0[2];\n"
+    },
+    "ZXZ": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.194612-03:00",
+        "end": "2026-11-26T21:55:08.195613-03:00"
+      },
+      "counts": {
+        "000": 256,
+        "010": 256,
+        "101": 256,
+        "111": 256
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nh q0[1];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nh q0[1];\n"
+    },
+    "ZYX": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.196613-03:00",
+        "end": "2026-11-26T21:55:08.197610-03:00"
+      },
+      "counts": {
+        "000": 128,
+        "001": 128,
+        "010": 128,
+        "011": 128,
+        "100": 128,
+        "101": 128,
+        "110": 128,
+        "111": 128
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nsdg q0[1];\nh q0[1];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nrz(-1.5707963267948966) q0[1];\nh q0[1];\nh q0[2];\n"
+    },
+    "ZYY": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.197610-03:00",
+        "end": "2026-11-26T21:55:08.199609-03:00"
+      },
+      "counts": {
+        "000": 128,
+        "001": 128,
+        "010": 128,
+        "011": 128,
+        "100": 128,
+        "101": 128,
+        "110": 128,
+        "111": 128
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nsdg q0[1];\nh q0[1];\nsdg q0[2];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nrz(-1.5707963267948966) q0[1];\nh q0[1];\nrz(-1.5707963267948966) q0[2];\nh q0[2];\n"
+    },
+    "ZYZ": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.200612-03:00",
+        "end": "2026-11-26T21:55:08.202613-03:00"
+      },
+      "counts": {
+        "000": 256,
+        "010": 256,
+        "101": 256,
+        "111": 256
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nsdg q0[1];\nh q0[1];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nrz(-1.5707963267948966) q0[1];\nh q0[1];\n"
+    },
+    "ZZX": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.202613-03:00",
+        "end": "2026-11-26T21:55:08.203611-03:00"
+      },
+      "counts": {
+        "000": 256,
+        "001": 256,
+        "110": 256,
+        "111": 256
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nh q0[2];\n"
+    },
+    "ZZY": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.205028-03:00",
+        "end": "2026-11-26T21:55:08.206029-03:00"
+      },
+      "counts": {
+        "000": 256,
+        "001": 256,
+        "110": 256,
+        "111": 256
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\nsdg q0[2];\nh q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\nrz(-1.5707963267948966) q0[2];\nh q0[2];\n"
+    },
+    "ZZZ": {
+      "timestamps": {
+        "start": "2026-11-26T21:55:08.206029-03:00",
+        "end": "2026-11-26T21:55:08.207032-03:00"
+      },
+      "counts": {
+        "000": 512,
+        "111": 512
+      },
+      "qasm": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncx q0[0],q0[1];\ncx q0[0],q0[2];\n",
+      "native": "OPENQASM 2.0;\ninclude \"qelib1.inc\";\nqreg q0[3];\nh q0[0];\ncnot q0[0],q0[1];\ncnot q0[0],q0[2];\n"
+    }
+  }
+}

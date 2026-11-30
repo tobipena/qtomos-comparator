@@ -1,0 +1,504 @@
+{
+  "metadata": {
+    "circuit_name": "Ghz",
+    "qubits": 3,
+    "mode": "sim",
+    "shots": 1024,
+    "endian": "big",
+    "timestamps": {
+      "start": "2026-06-24T14:25:34.243772-03:00",
+      "end": "2026-06-24T15:20:19.086031-03:00"
+    },
+    "example_kind": "constructed_format_fixture_not_acquired",
+    "source_file": "qtomos/experiments/qpu_results_3q.json",
+    "note": "Ejemplo construido para comparar estructuras. Valores y fechas copiados del historico; no es otra adquisicion ni una simulacion ejecutada. mode=sim es un valor de prueba."
+  },
+  "measurements": {
+    "XXX": {
+      "counts": {
+        "000": 201,
+        "001": 83,
+        "010": 78,
+        "011": 146,
+        "100": 134,
+        "101": 77,
+        "110": 120,
+        "111": 185
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "XXY": {
+      "counts": {
+        "000": 115,
+        "001": 102,
+        "010": 92,
+        "011": 229,
+        "100": 109,
+        "101": 131,
+        "110": 141,
+        "111": 105
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "XXZ": {
+      "counts": {
+        "000": 125,
+        "001": 124,
+        "010": 133,
+        "011": 138,
+        "100": 140,
+        "101": 114,
+        "110": 134,
+        "111": 116
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "XYX": {
+      "counts": {
+        "000": 231,
+        "001": 55,
+        "010": 82,
+        "011": 181,
+        "100": 82,
+        "101": 130,
+        "110": 179,
+        "111": 84
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "XYY": {
+      "counts": {
+        "000": 83,
+        "001": 186,
+        "010": 116,
+        "011": 239,
+        "100": 185,
+        "101": 56,
+        "110": 85,
+        "111": 74
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "XYZ": {
+      "counts": {
+        "000": 81,
+        "001": 168,
+        "010": 137,
+        "011": 93,
+        "100": 71,
+        "101": 197,
+        "110": 176,
+        "111": 101
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "XZX": {
+      "counts": {
+        "000": 86,
+        "001": 133,
+        "010": 145,
+        "011": 158,
+        "100": 100,
+        "101": 198,
+        "110": 102,
+        "111": 102
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "XZY": {
+      "counts": {
+        "000": 97,
+        "001": 157,
+        "010": 189,
+        "011": 79,
+        "100": 82,
+        "101": 144,
+        "110": 121,
+        "111": 155
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "XZZ": {
+      "counts": {
+        "000": 253,
+        "001": 87,
+        "010": 42,
+        "011": 196,
+        "100": 119,
+        "101": 88,
+        "110": 70,
+        "111": 169
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "YXX": {
+      "counts": {
+        "000": 52,
+        "001": 149,
+        "010": 196,
+        "011": 88,
+        "100": 78,
+        "101": 256,
+        "110": 172,
+        "111": 33
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "YXY": {
+      "counts": {
+        "000": 83,
+        "001": 268,
+        "010": 239,
+        "011": 56,
+        "100": 130,
+        "101": 51,
+        "110": 81,
+        "111": 116
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "YXZ": {
+      "counts": {
+        "000": 217,
+        "001": 4,
+        "010": 2,
+        "011": 297,
+        "100": 323,
+        "101": 16,
+        "110": 6,
+        "111": 159
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "YYX": {
+      "counts": {
+        "000": 69,
+        "001": 165,
+        "010": 183,
+        "011": 88,
+        "100": 268,
+        "101": 94,
+        "110": 104,
+        "111": 53
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "YYY": {
+      "counts": {
+        "000": 161,
+        "001": 211,
+        "010": 96,
+        "011": 77,
+        "100": 127,
+        "101": 86,
+        "110": 134,
+        "111": 132
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "YYZ": {
+      "counts": {
+        "000": 134,
+        "001": 166,
+        "010": 131,
+        "011": 89,
+        "100": 88,
+        "101": 107,
+        "110": 122,
+        "111": 187
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "YZX": {
+      "counts": {
+        "000": 169,
+        "001": 67,
+        "010": 95,
+        "011": 204,
+        "100": 134,
+        "101": 142,
+        "110": 157,
+        "111": 56
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "YZY": {
+      "counts": {
+        "000": 82,
+        "001": 192,
+        "010": 132,
+        "011": 161,
+        "100": 166,
+        "101": 63,
+        "110": 104,
+        "111": 124
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "YZZ": {
+      "counts": {
+        "000": 166,
+        "001": 61,
+        "010": 164,
+        "011": 113,
+        "100": 104,
+        "101": 183,
+        "110": 69,
+        "111": 164
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "ZXX": {
+      "counts": {
+        "000": 80,
+        "001": 80,
+        "010": 168,
+        "011": 152,
+        "100": 53,
+        "101": 125,
+        "110": 216,
+        "111": 150
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "ZXY": {
+      "counts": {
+        "000": 96,
+        "001": 148,
+        "010": 190,
+        "011": 88,
+        "100": 78,
+        "101": 149,
+        "110": 198,
+        "111": 77
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "ZXZ": {
+      "counts": {
+        "000": 176,
+        "001": 76,
+        "010": 188,
+        "011": 82,
+        "100": 156,
+        "101": 100,
+        "110": 60,
+        "111": 186
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "ZYX": {
+      "counts": {
+        "000": 136,
+        "001": 142,
+        "010": 130,
+        "011": 130,
+        "100": 61,
+        "101": 69,
+        "110": 188,
+        "111": 168
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "ZYY": {
+      "counts": {
+        "000": 170,
+        "001": 118,
+        "010": 131,
+        "011": 126,
+        "100": 151,
+        "101": 113,
+        "110": 134,
+        "111": 81
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "ZYZ": {
+      "counts": {
+        "000": 109,
+        "001": 38,
+        "010": 145,
+        "011": 113,
+        "100": 169,
+        "101": 173,
+        "110": 60,
+        "111": 217
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "ZZX": {
+      "counts": {
+        "000": 215,
+        "001": 131,
+        "010": 21,
+        "011": 27,
+        "100": 80,
+        "101": 52,
+        "110": 229,
+        "111": 269
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "ZZY": {
+      "counts": {
+        "000": 232,
+        "001": 142,
+        "010": 38,
+        "011": 78,
+        "100": 29,
+        "101": 155,
+        "110": 134,
+        "111": 216
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    },
+    "ZZZ": {
+      "counts": {
+        "000": 353,
+        "001": 76,
+        "010": 24,
+        "011": 52,
+        "100": 99,
+        "101": 28,
+        "110": 15,
+        "111": 377
+      },
+      "timestamps": {
+        "start": "2026-06-24T14:25:34.243772-03:00",
+        "end": "2026-06-24T15:20:19.086031-03:00"
+      },
+      "qasm": "// Ejemplo de estructura: QASM real no disponible",
+      "native": "Ejemplo de estructura: representacion nativa real no disponible"
+    }
+  }
+}

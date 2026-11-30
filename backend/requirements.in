@@ -1,0 +1,5 @@
+# Dependencias directas. requirements.txt fija también las transitivas verificadas.
+fastapi
+uvicorn
+python-dotenv
+psycopg[binary]
